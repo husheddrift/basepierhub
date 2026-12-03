@@ -28,20 +28,38 @@ void absolute_diff() {
     (void)diff;
 }
 
+void swap_values() {
+    int a = 5, b = 11;
+    int tmp = a;
+    a = b;
+    b = tmp;
+    (void)a;
+    (void)b;
+}
+
+void divisor_count() {
+    int n = 36;
+    int count = 0;
+    for (int d = 1; d <= n; ++d) {
+        if (n % d == 0) count += 1;
+    }
+    (void)count;
+}
+
 extern "C" int clever_crescent();
-extern "C" void amber_maple();
-extern "C" void vivid_summit();
-extern "C" void eager_orbit();
-extern "C" void placid_beacon();
+extern "C" void mellow_summit();
+extern "C" void ivory_thicket();
+extern "C" void noble_lantern();
 
 int main() {
     sum_evens();
     collect_triples();
     half_value();
     absolute_diff();
-    amber_maple();
-    vivid_summit();
-    eager_orbit();
-    placid_beacon();
+    swap_values();
+    divisor_count();
+    mellow_summit();
+    ivory_thicket();
+    noble_lantern();
     return clever_crescent();
 }
